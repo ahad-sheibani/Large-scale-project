@@ -1,5 +1,13 @@
 @import "tailwindcss";
 
+html {
+  font-family: var(--font-iranYekan);
+}
+
+:lang(en) {
+  font-family: var(--font-figtree);
+}
+
 /* :root {
   --background: #ffffff;
   --foreground: #171717;

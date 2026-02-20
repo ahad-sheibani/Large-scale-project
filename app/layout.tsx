@@ -1,14 +1,48 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Figtree } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
+const IranYekan = localFont({
+  src: [
+    {
+      path: "../public/fonts/IRANYekanX-Thin.woff2",
+      weight: "100",
+      style: "normal",
+    },
+    {
+      path: "../public/fonts/IRANYekanX-Light.woff2",
+      weight: "300",
+      style: "normal",
+    },
+    {
+      path: "../public/fonts/IRANYekanX-Regular.woff2",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "../public/fonts/IRANYekanX-Demibold.woff2",
+      weight: "600",
+      style: "normal",
+    },
+    {
+      path: "../public/fonts/IRANYekanX-Bold.woff2",
+      weight: "700",
+      style: "normal",
+    },
+    {
+      path: "../public/fonts/IRANYekanX-Black.woff2",
+      weight: "900",
+      style: "normal",
+    },
+  ],
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+  variable: "--font-iranYekan",
+});
+const figtree = Figtree({
+  variable: "--font-figtree",
+  display: "swap",
+  weight: ["300", "400", "500", "600", "700", "800", "900"],
   subsets: ["latin"],
 });
 
@@ -24,10 +58,10 @@ export default function RootLayout({
 }>) {
   return (
     <>
-      <html lang="en" dir={"rtl"}>
+      <html dir={"rtl"} className={`${figtree.variable} ${IranYekan.variable}`}>
         <body className="flex flex-col min-h-screen ">
           <header className="color- h-20 bg-gray-200 flex items-center justify-center">
-            header
+            پروژه مقیاس بزرک
           </header>
           <div className="flex flex-1 jusify-center items-center">
             {children}

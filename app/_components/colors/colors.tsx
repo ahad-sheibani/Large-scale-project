@@ -8,7 +8,7 @@ const getTextColor = (background: string): string => {
 };
 export const Colors: FC = () => {
   return (
-    <div className="flex flex-wrap justify-center">
+    <div lang="en" className="flex flex-wrap justify-center">
       {Object.entries(tailwindColors).map(([name, color]) => (
         <ColorBox key={name} name={name} color={color} />
       ))}
