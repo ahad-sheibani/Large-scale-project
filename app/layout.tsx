@@ -29,7 +29,9 @@ export default function RootLayout({
           <header className="color- h-20 bg-gray-200 flex items-center justify-center">
             header
           </header>
-          <div className="flex flex-1">{children}</div>
+          <div className="flex flex-1 jusify-center items-center">
+            {children}
+          </div>
         </body>
       </html>
       <footer className="h-20 bg-gray-200 flex items-center justify-center">
