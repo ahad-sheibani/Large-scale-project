@@ -8,6 +8,52 @@ html {
   font-family: var(--font-figtree);
 }
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-current: currentColor;
+  --color-transparent: transparent;
+  --color-white: #f9f9f9;
+  --color-primary: #007bec;
+  --color-primary-content: #ffffff;
+  --color-primary-focus: #0060c0; /* approximate darken(7%) - adjust as needed */
+  --color-secondary: #6c5ce7;
+  --color-secondary-content: #ffffff;
+  --color-secondary-focus: #5a4bc2; /* approximate */
+  --color-accent: #1fb2a5;
+  --color-accent-content: #ffffff;
+  --color-accent-focus: #1a968c; /* approximate */
+  --color-neutral: #2a323c;
+  --color-neutral-content: #e5e7eb; /* light foreground on dark bg */
+  --color-neutral-focus: #242a33; /* slight darken */
+  --color-base-25: #353d47;
+  --color-base-50: #2a323c;
+  --color-base-75: #20272e;
+  --color-base-100: #1d232a;
+  --color-base-200: #191e24;
+  --color-base-300: #15191e;
+  --color-base-content: #a6adbb;
+  --color-info: #3abff8;
+  --color-info-content: #0f172a; /* dark text on light bg */
+  --color-success: #36d399;
+  --color-success-content: #0f172a;
+  --color-warning: #fbbd23;
+  --color-warning-content: #0f172a;
+  --color-error: #f87272;
+  --color-error-content: #0f172a;
+  --color-gradient-first: #34eaa0;
+  --color-gradient-second: #0fa2e9;
+}
+
+/* Optional: force dark mode scrollbars, etc. */
+html.dark {
+  color-scheme: dark;
+}
+
+@utility container {
+  margin-inline: auto;
+}
+
 /* :root {
   --background: #ffffff;
   --foreground: #171717;

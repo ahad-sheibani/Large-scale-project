@@ -68,15 +68,8 @@ const config: Config = {
   ],
   theme: {
     colors: tailwindColors,
-    extend: {
-      fontFamily: {
-        sans: ["Inter", "system-ui", "sans-serif"],
-      },
-    },
   },
-  plugins: [
-    // مثلاً @tailwindcss/typography
-  ],
+  darkMode: "class",
 };
 
 export default config;

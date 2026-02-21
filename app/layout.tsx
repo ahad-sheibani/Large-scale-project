@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Figtree } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
+import { Header } from "./_components/header/header";
+import { Footer } from "./_components/footer/footer";
 
 const IranYekan = localFont({
   src: [
@@ -58,19 +60,18 @@ export default function RootLayout({
 }>) {
   return (
     <>
-      <html dir={"rtl"} className={`${figtree.variable} ${IranYekan.variable}`}>
-        <body className="flex flex-col min-h-screen ">
-          <header className="color- h-20 bg-gray-200 flex items-center justify-center">
-            پروژه مقیاس بزرک
-          </header>
+      <html
+        dir={"rtl"}
+        className={`dark ${figtree.variable} ${IranYekan.variable} `}
+      >
+        <body className=" grid grid-rows-[80px_1fr_auto] min-h-screen dark:bg-base-100 bg-white text-base-100 dark:text-base-content ">
+          <Header />
           <div className="flex flex-1 jusify-center items-center">
             {children}
           </div>
         </body>
       </html>
-      <footer className="h-20 bg-gray-200 flex items-center justify-center">
-        footer
-      </footer>
+      <Footer />
     </>
   );
 }
